@@ -47,3 +47,17 @@ def smart_locker():
                         print(">>> Gagal: PIN baru harus terdiri dari tepat 4 digit angka. <<<")
                 else:
                     print(">>> PIN lama salah! <<<")
+
+        elif pilihan == "4":
+            status = "TERBUKA (Unlocked)" if is_unlocked else "TERKUNCI (Locked)"
+            print(f"Status Locker saat ini: {status}")
+
+        elif pilihan == "5":
+            print("Terima kasih telah menggunakan Smart Locker. Sampai jumpa!")
+            break
+        else:
+            print("Pilihan tidak valid. Silakan masukkan angka 1 sampai 5.")
+
+# Menjalankan program
+if __name__ == "__main__":
+    smart_locker()
